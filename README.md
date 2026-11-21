@@ -1,6 +1,6 @@
 # Windows-OS : un bureau façon Windows 11 sur NumWorks
 
-**Windows-OS remplace l'écran d'accueil de la calculatrice NumWorks (n0120)
+**Windows-OS remplace l'écran d'accueil de la calculatrice NumWorks (n0110, n0115 ou n0120)
 par un bureau inspiré de Windows 11** : un pointeur de souris, une barre des
 tâches, un menu Démarrer avec recherche, des paramètres rapides et de vraies
 fenêtres (Terminal, Fichiers, Gestionnaire des tâches, Snake, 2048,
@@ -109,7 +109,7 @@ NumWorks, dans ton compte GitHub ou sur ton Mac.
    privée (*Add file* > *Upload files*). Ils seront préparés et inclus dans
    l'installateur.
 3. Dans ta copie : onglet **Actions** > **Build Windows-OS** > **Run workflow**.
-4. Environ 15 minutes plus tard, en bas de la page de la compilation,
+4. Environ 30 minutes plus tard (un firmware par modèle), en bas de la page de la compilation,
    télécharge **Windows-OS-Mac** ou **Windows-OS-Windows** et décompresse-le
    (deux fois pour la version Mac : GitHub met le zip dans un zip).
 
@@ -165,9 +165,17 @@ Windows-OS et le démarre.
 
 ## À savoir
 
-- **Calculatrice** : NumWorks **n0120**, avec le logiciel officiel
+- **Calculatrice** : NumWorks **n0110**, **n0115** ou **n0120**, avec le logiciel officiel
   **26.4.0** dans le slot A. Windows-OS est compilé à partir d'Epsilon 26.1
   (la dernière version publiée) avec le numéro de version 26.4.0.
+- **Trois modèles** : la compilation produit un firmware par modèle
+  (n0110, n0115, n0120) et l'installateur choisit tout seul celui de la
+  calculatrice branchée. Mets d'abord ta calculatrice à jour sur
+  numworks.com : le système doit avoir la même version que le logiciel
+  officiel du slot A.
+- **Jeux trop gros** : un jeu qui ne tient pas dans le slot B (NumPlay,
+  par exemple) est ignoré avec un message, au lieu de faire échouer la
+  compilation. Retire-le du dossier `games/`.
 - **Après un Reset**, la calculatrice revient sur le système officiel :
   Windows-OS reste dans le slot B, il suffit de relancer l'installation.
 - **Un seul système dans le slot B** : Windows-OS remplace

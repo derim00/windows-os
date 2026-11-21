@@ -1,4 +1,4 @@
-# Builds YOUR Windows-OS (a Windows 11 style desktop for the NumWorks n0120)
+# Builds YOUR Windows-OS (a Windows 11 style desktop for the NumWorks n0110, n0115 and n0120)
 # with its one-click installers for Mac and for Windows (a .exe, nothing to
 # install on the PC).
 #
@@ -10,7 +10,7 @@
 # Games: put .nwa files in the games/ folder of your private copy, they are
 # pre-linked for slot B and shipped with both installers.
 #
-# Actions tab -> "Build Windows-OS" -> Run workflow. About 15 minutes, then
+# Actions tab -> "Build Windows-OS" -> Run workflow. About 30 minutes (one firmware per model), then
 # download Windows-OS-Mac or Windows-OS-Windows at the bottom of the run's
 # page.
 name: Build Windows-OS
